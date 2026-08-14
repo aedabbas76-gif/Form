@@ -1,0 +1,33 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استبيان الصحة النفسية والجسدية</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><small>استبيان أكاديمي</small><h1>مقياس الصحة النفسية والجسدية</h1><p>يرجى الإجابة بدقة. تستخدم الإجابات لأغراض إحصائية وبحثية.</p></div></header>
+<main><div class="progress"><span>تقدم الاستبيان</span><b id="pct">0%</b><div><i id="bar"></i></div></div>
+<form name="hbsc-survey" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="form">
+<input type="hidden" name="form-name" value="hbsc-survey"><p class="hide"><input name="bot-field"></p>
+
+<section><h2><b>1</b> البيانات الأساسية</h2>
+<label>الجنس <em>*</em></label><div class="opts"><label><input type="radio" name="gender" value="ذكر" required> ذكر</label><label><input type="radio" name="gender" value="أنثى"> أنثى</label></div>
+<label>العمر <em>*</em></label><input name="age" type="number" min="10" max="100" required>
+<label>الوظيفة <em>*</em></label><input name="occupation" required placeholder="مثال: طالب">
+<label>هل لديك أمراض مزمنة؟ <em>*</em></label><div class="opts"><label><input type="radio" name="chronic" value="لا" required> لا</label><label><input type="radio" name="chronic" value="نعم"> نعم</label></div>
+<label>هل تمارس الرياضة بانتظام؟ <em>*</em></label><div class="opts"><label><input type="radio" name="exercise" value="نعم" required> نعم</label><label><input type="radio" name="exercise" value="لا"> لا</label></div>
+<div class="two"><div><label>الوزن (كغم) <em>*</em></label><input name="weight" type="number" step=".1" required></div><div><label>الطول (سم) <em>*</em></label><input name="height" type="number" required></div></div>
+</section>
+
+<section><h2><b>2</b> مقياس الصحة النفسية والجسدية</h2><p><strong>خلال آخر 6 أشهر الماضية، كم مرة عانيت من الأعراض التالية؟</strong></p><p class="muted">اختر إجابة واحدة لكل عرض.</p><div id="questions"></div></section>
+
+<section><h2><b>3</b> المتغيرات الضابطة</h2>
+<label>خلال الأيام الـ7 الماضية، كم يومًا مارست نشاطًا بدنيًا لمدة 60 دقيقة على الأقل؟ <em>*</em></label>
+<select name="activity_days" required><option value="">اختر</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select>
+<label>إلى أي مدى تشعر بالضغط الأكاديمي/الدراسي؟ <em>*</em></label>
+<div class="vertical opts"><label><input type="radio" name="academic_stress" value="لا أشعر بضغط" required> لا أشعر بضغط</label><label><input type="radio" name="academic_stress" value="ضغط خفيف"> ضغط خفيف</label><label><input type="radio" name="academic_stress" value="ضغط متوسط"> ضغط متوسط</label><label><input type="radio" name="academic_stress" value="ضغط شديد"> ضغط شديد</label></div>
+<label>خلال آخر شهر، كم مرة تعرضت لمواقف أو أحداث مزعجة؟ <em>*</em></label>
+<div class="vertical opts"><label><input type="radio" name="stressful_events" value="لم أتعرض" required> لم أتعرض</label><label><input type="radio" name="stressful_events" value="مرة أو مرتين"> مرة أو مرتين</label><label><input type="radio" name="stressful_events" value="3-5 مرات"> 3–5 مرات</label><label><input type="radio" name="stressful_events" value="أكثر من 5 مرات"> أكثر من 5 مرات</label></div>
+<label>كم ساعة تقريبًا تقضي يوميًا أمام الشاشات لأغراض غير الدراسة؟ <em>*</em></label>
+<select name="screen_time" required><option value="">اختر</option><option>أقل من ساعة</option><option>1–2 ساعة</option><option>3–4 ساعات</option><option>5–6 ساعات</option><option>أكثر من 6 ساعات</option></select>
+</section>
+<div class="privacy"><strong>الخصوصية:</strong> لا تكتب اسمك أو رقم هاتفك أو أي معلومة تعريفية غير مطلوبة.</div>
+<button>إرسال الاستبيان ←</button><p id="status"></p></form></main>
+<footer>استبيان بحثي</footer><script src="script.js"></script></body></html>
